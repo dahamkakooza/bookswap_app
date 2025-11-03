@@ -50,7 +50,7 @@ Android Studio/VSCode
 
 Step 1: Clone the Repository
 bash
-git clone https://github.com/yourusername/bookswap-app.git
+git clone https://github.com/dahamkakooza/bookswap-app.git
 cd bookswap-app
 Step 2: Install Dependencies
 bash
